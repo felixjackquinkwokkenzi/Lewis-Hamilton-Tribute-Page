@@ -7,6 +7,9 @@ Built purely with HTML and CSS, this project aims to demonstrate clean structure
 
 The page includes sections highlighting Hamilton’s journey, championship titles, fan community, and contact information — all wrapped in a sleek, motorsport-inspired interface.
 
+## Live Demo
+👉 [Live Demo](https://felixjackquinkwokkenzi.github.io/Lewis-Hamilton-Tribute-Page/)
+
 ## ✨ Features
 
 - Responsive Navigation Bar with mobile hamburger toggle
